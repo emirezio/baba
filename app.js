@@ -1,6 +1,6 @@
 const copy = {
  fa: {
-  dedication:'برای بابام اکبر', dad:'بابای عزیزم،', wish:'روزت مبارک',
+  dedication:'برای بابام', dad:'بابای عزیزم،', wish:'روزت مبارک',
   intro:'از کارابوک تا تبریز، هر چقدر هم که دور باشیم، دلم همیشه پیشته. خیلی دوستت دارم بابا.',
   read:'نامه‌ام رو باز کن', from:'کارابوک', to:'تبریز',
   dear:'بابا جونم،',
@@ -17,7 +17,7 @@ const copy = {
   labels:['عکس قبلی','عکس بعدی','نمایش عکس کامل','بستن','انتخاب زبان','عکس']
  },
  tr: {
-  dedication:'Babam Ekber’e', dad:'Canım babam,', wish:'Babalar Günün kutlu olsun!',
+  dedication:'Babama', dad:'Canım babam,', wish:'Babalar Günün kutlu olsun!',
   intro:'Karabük’ten Tebriz’e, aramızda ne kadar mesafe olursa olsun kalbim hep seninle. Seni çok seviyorum baba.',
   read:'Mektubumu aç', from:'Karabük', to:'Tebriz',
   dear:'Canım babam,',
