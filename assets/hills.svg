@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 210" preserveAspectRatio="none">
+<defs>
+ <g id="tree"><path fill="#748373" d="M0 0Q-22-3 0-74Q22-4 0 0"/><path stroke="#596353" stroke-width="3" d="M0 7V-47"/></g>
+ <g id="house" stroke="#825940" stroke-width="2.5">
+ <path fill="#ffe8bd" d="M0 0V-57H67V0Z"/><path fill="#c77950" d="M-8-57 9-76H55L75-57Z"/>
+ <path fill="none" d="M0-28H67M4-56V0M62-56V0M13-28V0M54-28V0M33-57V-28"/>
+ <path fill="#765847" d="M14-48h8v13h-8zM44-48h8v13h-8zM28 0v-19h11V0"/>
+ </g>
+ <g id="tower" fill="#d69966"><path d="M-7 0V-76H7V0M-10-76v-6h20v6M-6-82v-11L0-104 6-93v11"/><path stroke="#597e78" stroke-width="4" d="M-7-63H7M-7-54H7M-7-25H7"/></g>
+</defs>
+<circle cx="1260" cy="74" r="51" fill="#f8d099"/>
+<path fill="#f4dfbe" d="M0 41 73 18 185 78 265 54 449 147 690 189 923 151 1056 108 1134 63 1181 86 1337 28 1440 65V210H0"/>
+<path fill="#e8c39e" d="M0 14Q105 28 182 99L231 82 390 156 795 206 1012 137 1073 147 1232 84 1303 110 1440 32V210H0"/>
+<path fill="#bdc1a4" d="M0 77Q120 49 290 134T571 183Q719 156 911 187Q1042 187 1150 139T1440 90V210H0"/>
+<path fill="#96a58a" d="M0 131Q107 75 245 148T692 209L1440 168V210H0"/>
+<use href="#tree" x="26" y="132"/><use href="#tree" x="49" y="119"/>
+<use href="#house" transform="translate(85 136) scale(.95)"/><use href="#house" transform="translate(12 173) scale(1.1)"/><use href="#tree" x="93" y="170"/>
+<use href="#house" transform="translate(135 167) scale(.84)"/><use href="#tree" x="210" y="164"/><use href="#tree" transform="translate(231 176) scale(.75)"/>
+<use href="#tower" x="1240" y="168"/><use href="#tower" x="1372" y="158"/>
+<path fill="#598d8e" d="M1266 115C1256 73 1296 76 1306 48C1316 76 1356 73 1346 115Z"/>
+<path fill="none" stroke="#b2cec0" stroke-width="3" d="M1306 56Q1278 90 1287 111M1306 56Q1334 90 1325 111M1306 56V109"/>
+<path fill="#e0ab79" d="M1211 180V135H1261V109H1350V131H1400V178"/>
+<path stroke="#518185" fill="#f7ca8d" stroke-width="5" d="M1278 174V119H1334V170"/>
+<path fill="#88664e" d="M1289 175V149Q1289 139 1306 130Q1323 139 1323 149V175"/>
+<use href="#tree" x="1410" y="152"/><use href="#tree" x="1196" y="176"/>
+<path fill="#7d917a" d="M0 150Q110 122 301 192L403 210H0M850 210Q974 167 1098 179T1440 120V210"/>
+<path fill="#607a69" d="M0 162Q135 155 218 210H0M1110 210Q1312 149 1440 170V210"/>
+<path fill="none" stroke="#94735b" stroke-width="2.6" stroke-linecap="round" d="M160 35q9-1 13 6q3-9 13-10M195 16q6 0 10 4q2-6 8-7M1140 39q7 0 11 6q4-9 13-9"/>
+</svg>
